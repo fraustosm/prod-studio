@@ -1,0 +1,34 @@
+# Dependencias
+node_modules/
+
+# Ejecutables generados
+release/
+dist/
+build/
+out/
+
+# Electron Packager
+ProductivityStudio-win32-x64/
+ProductivityStudio-darwin-arm64/
+ProductivityStudio-darwin-x64/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Mac
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Datos locales de pruebas
+data/
+
+# Variables de entorno
+.env

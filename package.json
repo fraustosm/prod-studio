@@ -1,0 +1,17 @@
+{
+  "name": "productivity-studio",
+  "version": "1.0.0",
+  "description": "Aplicación de productividad con Pomodoro, To-Do List, Historial y Temas",
+  "main": "main.js",
+  "author": "Maria Frausto",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "package": "electron-packager . ProductivityStudio --platform=win32 --arch=x64 --overwrite"
+  },
+  "devDependencies": {
+    "electron": "^37.0.0",
+    "electron-packager": "^17.1.2"
+  }
+}

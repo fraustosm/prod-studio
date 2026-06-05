@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Productivity Studio
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="../css/styles.css"
+    >
+
+</head>
+
+<body class="light">
+
+    <header>
+
+        <h1>
+            Productivity Studio
+        </h1>
+
+        <nav>
+
+            <button id="dashboardBtn">
+                Dashboard
+            </button>
+
+            <button id="historyBtn">
+                Historial
+            </button>
+
+            <button id="themeBtn">
+                🌙 Tema
+            </button>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- DASHBOARD -->
+
+        <section class="dashboard">
+
+            <div class="card">
+
+                <h2>
+                    Pomodoro
+                </h2>
+
+                <div id="timer">
+                    25:00
+                </div>
+
+                <div class="controls">
+
+                    <button id="startBtn">
+                        Iniciar
+                    </button>
+
+                    <button id="pauseBtn">
+                        Pausar
+                    </button>
+
+                    <button id="resetBtn">
+                        Reiniciar
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h2>
+                    Nueva tarea
+                </h2>
+
+                <input
+                    id="taskTitle"
+                    type="text"
+                    placeholder="Título"
+                >
+
+                <textarea
+                    id="taskDescription"
+                    placeholder="Descripción"
+                ></textarea>
+
+                <button id="addTask">
+                    Agregar tarea
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <h2>
+                    Mis tareas
+                </h2>
+
+                <ul id="taskList">
+
+                </ul>
+
+            </div>
+
+            <div class="card">
+
+                <h2>
+                    Estadísticas
+                </h2>
+
+                <p>
+                    Pomodoros:
+                    <span id="pomodoroCount">
+                        0
+                    </span>
+                </p>
+
+                <p>
+                    Tareas completadas:
+                    <span id="completedTasks">
+                        0
+                    </span>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/tasks.js"></script>
+    <script src="../js/pomodoro.js"></script>
+
+<script>
+document
+    .getElementById("historyBtn")
+    .addEventListener("click", () => {
+
+        window.location.href =
+            "history.html";
+
+    });
+</script>
+</body>
+</html>
